@@ -1,0 +1,14 @@
+{
+  "name": "dont-roast-me-leaderboard-server",
+  "version": "1.0.0",
+  "description": "Don't Roast Me weekly leaderboard & v6 chunked physics-replay anti-cheat server (zero external dependencies)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "admin": "node admin.js"
+  },
+  "license": "MIT"
+}
